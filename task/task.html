@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой первый сайт</title>
+</head>
+<body>
+
+    <h1>Про меня</h1>
+    
+    <img src="https://avatars.mds.yandex.net/i?id=1b2194107540082d63d4fa5fdc8d28c9fa964af5-7555069-images-thumbs&n=13">  
+    
+    <p>Привет! Меня зовут Владимир, я - начинающий веб-разработчик, но не только... </p>
+    
+    <h2>Моё образование:</h2>
+<table>
+    <tr>
+        <td><b> № __</b></td>
+        <td><b> Учебное заведение __ </b></td>
+        <td><b> Специальность </b></td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>ГОУ ВО "КГУ"</td>
+        <td>инженер по стандартизации и сертификации</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>АНО ДПО "ЦМИ"</td>
+        <td>web-программист (начальный уровень)</td>
+    </tr>
+</table>
+    <h2>Мои навыки:</h2>
+    <ol>
+        <li>Создание 3-D моделей в системе «КОМПАС-3D».</li>
+        <li>Разработка КД с помощью «КОМПАС-3D».</li>
+        <li>Работа с таблицами в Excel.</li>
+        <li>Работа с хостингом.</li>
+        <li>Работа с HTML в VS Code.</li>
+        <li>Основы CSS.</li>
+        <li>Создание форм.</li>
+    </ol>
+
+    <h3>Уровень владения:</h3>
+    <ul>
+        <li>с 1 по 3 - продвинутый,</li>
+        <li>с 4 по 7 - начальный.</li>
+    </ul>
+
+    <h2>Мои проекты:</h2>
+    <h3> Сайт-визитка </h3>
+    <p>Мой первый сайт:</p>
+    <a href="index.html">Посмотреть проект</a>
+
+    <h3> Сайт пиццерии </h3>
+    <p>Учебный проект с формой заказа:</p>
+    <li><a href="задание_4\page2.html">Перейти к заказу</a></li>
+
+    <h2>Форма обратной связи</h2>
+    <form action="#" method="POST"> 
+        <label for="name" ><b>Ваше имя:</b></label> <br>
+        <input type="text" name="name" id="name" placeholder="Введите Ваше имя" value="" maxlength="50" required ><br>
+        <p> </p> 
+
+        <label for="email" ><b>Ваш адрес эл. почты:</b></label> <br>
+        <input type="text" name="email" id="email"  placeholder="Ваша почта" value="examle@mail.com" required><br>
+        <p> </p>
+        
+        <label for="message" ><b>Тема сообщения:</b></label> <br>
+        <select name="message" id="message" >
+          <option> Предложение о работе</option>
+          <option> Дата собеседования</option>
+          <option> Описание вакансии</option>
+          <option> Контактный телефон</option>
+        </select> <br>
+        <p> </p> 
+
+        <label for="message" ><b>Сообщение:</b></label> <br>
+          <textarea name="message" rows="3" cols="40" placeholder="Введите Ваше сообщение" value=""></textarea><br>
+        <p> </p>
+        
+        <input type="checkbox" name="subscribe" value="yes" >Хочу получать рассылку о новых проектах</input>
+        <p> </p>
+        
+        <label for="urgency" ><b>Срочность:</b></label> <br>
+        <input type="radio" name="urgency" value="urgent" > Срочно <br>
+        <input type="radio" name="urgency" value="not_urgent" > Не срочно <br>
+        <p> </p>
+        <b><input type="submit" value="Отправить сообщение" ></b> 
+        <b><input type="submit" value="Очистить форму" > </b>
+    </form>
+
+    <p> ᴒ 2025 Мой личный сайт портфолио. Но все права в открытим доступе.</p>
+    <span> Сайт размещён на <a href="https://github.com/GenAccWeb/project2-VVPopov">бесплатном хостинге</a>| Домен: <b>github.com</b></span>
+
+</body>
+</html>
